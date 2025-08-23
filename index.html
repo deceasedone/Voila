@@ -3,124 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desktop Buddy - Shimeji Style</title>
+    <title>Virtual Desktop Buddy</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="environment">
-        <!-- Test Divs for Interaction -->
-        <div class="test-div" id="div1" data-name="Red Box">1</div>
-        <div class="test-div" id="div2" data-name="Green Box">2</div>
-        <div class="test-div" id="div3" data-name="Blue Box">3</div>
-        
-        <!-- Buddies Container -->
-        <div id="buddies-container"></div>
-        
-        <!-- Dropdown Menu (Hidden by default) -->
-        <div id="dropdown-menu" class="dropdown hidden">
-            <div class="dropdown-header">
-                <span>Buddy Commands</span>
-                <button id="close-dropdown" class="close-btn">×</button>
-            </div>
-            <div class="dropdown-content">
-                <div class="command-category">
-                    <h4>Movement</h4>
-                    <button data-command="walk-left">Walk Left</button>
-                    <button data-command="walk-right">Walk Right</button>
-                    <button data-command="walk-center">Walk Center</button>
-                    <button data-command="walk-left-sit">Walk Left + Sit</button>
-                    <button data-command="walk-right-sit">Walk Right + Sit</button>
-                    <button data-command="run-floor">Run Floor</button>
-                    <button data-command="crawl-floor">Crawl Floor</button>
-                    <button data-command="jump-left-wall">Jump Left Wall</button>
-                    <button data-command="jump-right-wall">Jump Right Wall</button>
-                    <button data-command="stand-up">Stand Up</button>
-                    <button data-command="sit-down">Sit Down</button>
-                    <button data-command="sit-dangling">Sit Dangling</button>
-                    <button data-command="lie-down">Lie Down</button>
-                </div>
-                
-                <div class="command-category">
-                    <h4>Climbing</h4>
-                    <button data-command="climb-left">Climb Left Wall</button>
-                    <button data-command="climb-right">Climb Right Wall</button>
-                    <button data-command="climb-top">Climb to Top</button>
-                    <button data-command="climb-edge">Climb Top Edge</button>
-                </div>
-                
-                <div class="command-category">
-                    <h4>Mouse</h4>
-                    <button data-command="chase-mouse">Chase Mouse</button>
-                    <button data-command="pin-mouse">Pin to Mouse</button>
-                    <button data-command="face-mouse">Sit Face Mouse</button>
-                    <button data-command="spin-head">Sit Spin Head</button>
-                </div>
-                
-                <div class="command-category">
-                    <h4>Playful</h4>
-                    <button data-command="poke">Poke</button>
-                    <button data-command="play">Play</button>
-                    <button data-command="sleep">Sleep</button>
-                    <button data-command="eat">Eat</button>
-                    <button data-command="sneak-behind">Sneak Behind</button>
-                </div>
-                
-                <div class="command-category">
-                    <h4>Object</h4>
-                    <button data-command="throw-element">Throw Element</button>
-                    <button data-command="jump-to-element">Jump To Element</button>
-                </div>
-                
-                <div class="command-category">
-                    <h4>Special</h4>
-                    <button data-command="voila">Voila (Summon)</button>
-                    <button data-command="toggle-auto">Toggle Auto Mode</button>
-                    <button data-command="remove">Remove Buddy</button>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <!-- Controls -->
-    <div class="controls">
-        <button id="summon-buddy" class="btn btn--primary">Summon Buddy</button>
-        <div class="info">
-            <h3>Animation Reference:</h3>
-            <div class="animation-legend">
-                <div class="legend-column">
-                    <div>1: Standing</div>
-                    <div>2: Falling</div>
-                    <div>3: Landing</div>
-                    <div>4: Sitting</div>
-                    <div>5: Lying down</div>
-                    <div>6: Dangling legs</div>
-                    <div>7: Walking left</div>
-                    <div>8: Walking right</div>
-                </div>
-                <div class="legend-column">
-                    <div>9: Running</div>
-                    <div>10: Crawling</div>
-                    <div>11: Climbing up</div>
-                    <div>12: Climbing down</div>
-                    <div>13: Jumping</div>
-                    <div>14: Being held</div>
-                    <div>15: Thrown</div>
-                    <div>16: Sleeping</div>
-                </div>
-                <div class="legend-column">
-                    <div>17: Eating</div>
-                    <div>18: Playing</div>
-                    <div>19: Sneaking</div>
-                    <div>20: Watering</div>
-                    <div>21: Idle stretch</div>
-                    <div>22: Look around</div>
-                    <div>23: Chasing mouse</div>
-                    <div>24: Spinning head</div>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <script src="app.js"></script>
+    <button id="summonBtn">Summon Buddy</button>
+    <div class="testing-ground" id="div1">Testing Ground 1</div>
+    <div class="testing-ground" id="div2">Testing Ground 2</div>
+    <div class="testing-ground" id="div3">Testing Ground 3</div>
+
+    <script src="script.js"></script>
 </body>
 </html>
